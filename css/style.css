@@ -1,0 +1,156 @@
+body {
+    overflow-x: hidden;
+    background-color: black;
+
+
+
+
+
+
+}
+#navbar {
+    position: sticky;
+    top: 0;
+    height: 80px;
+    background-color: transparent;
+    z-index: 999;
+    /* ✅ sab ke upar rahe */
+    backdrop-filter: blur(10px);
+    
+    /* ✅ glass effect */
+}
+
+/* ✅ ADDED: logo size control */
+.logo img {
+    width: 120px;
+margin-left: 90px;
+}
+
+#navbar .nav-link {
+    position: relative;
+    left: 200px;
+    padding-left: 40px;
+    color: white;   
+}
+.navbtn {
+    margin-right: 100px;
+}
+.navbtn1 {
+    margin: 15px;
+    height: 40px;
+    border-radius: 8px;
+    padding: 0 15px 0 15px;
+    background-color: #4f39f6;
+    border: none;
+    color: white;
+}
+
+.navbtn2 {
+    margin: 15px;
+    padding: 0 24px 0 24px;
+    border-radius: 8px;
+    height: 42px;
+    background-color: none;
+}
+
+.navbtn2:hover {
+    background-color: rgba(39, 8, 133, 0.232);
+    color: white;
+}
+#home {
+    margin: -80px -100px 0px -100px;
+    background: radial-gradient(ellipse at top center,
+            #000000 40%,
+            #2f2e83 55%,
+            #4537ad 60%,
+            #3722bd 65%,
+            #4037df 70%,
+            black 70%,
+            #000000 82%,
+            #000000 100%);
+}
+
+.homebtn1 {
+    border-radius: 25px;
+    margin-top: 190px;
+}
+
+.homeh1 {
+    font-size: 60px;
+    margin-top: 10px;
+    font-weight: 700;
+    color: white;
+    font-family: "poppin", sans-serif;
+
+}
+
+.homep {
+    margin-top: 20px;
+    color: white;
+    font-family: "poppin", sans-serif;
+}
+
+.homebtn2 {
+    position: relative;
+    top: -100px;
+    left: 370px;
+    margin-left: 10px;
+    background-color: #4f39f6;
+    border: none;
+    padding: 7px 20px 7px 20px;
+
+}
+
+.homebtn3 {
+    position: relative;
+    top: -100px;
+    left: 370px;
+    margin-left: 10px;
+    padding: 5px 20px 5px 20px;
+
+}
+
+.homebtn3:hover {
+    background-color: rgba(159, 159, 159, 0.232);
+    color: white;
+}
+
+.homebtn2:hover {
+    background-color: #4935e1;
+
+    color: white;
+}
+
+.homeimg {
+    position: relative;
+    top: 170px;
+    right: 110px;
+}
+
+.creat-main {
+    margin-top: 290px;
+}
+
+.creation-h1 {
+    font-family: "poppin", sans-serif;
+    margin-top: 10px;
+    font-weight: 700;
+
+    color: white;
+}
+
+.creation-p {
+    font-family: "poppin", sans-serif;
+    color: rgb(89, 87, 104);
+}
+
+.creat-1,
+.creat-2,
+.creat-3 {
+    margin-top: 90px;
+}
+
+.creat-img {
+    border-radius: 20px;
+    height: 400px;
+}
