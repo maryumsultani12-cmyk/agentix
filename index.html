@@ -2,55 +2,57 @@
 <html lang="en">
 
 <head>
+    <!-- BASIC META -->
     <title>Title</title>
-    <!-- Required meta tags -->
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-    <!-- Bootstrap CSS v5.2.1 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
-    <!--icon link-->
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-        <!--google font link-->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Alex+Brush&family=Fjalla+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <!--css link-->
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- CUSTOM CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    
-    
-    <!-- NAVBAR START -->
+
+    <!-- ================= NAVBAR START ================= -->
     <nav class="navbar navbar-expand-lg" id="navbar">
         <div class="container-fluid">
 
+            <!-- Logo -->
             <a href="index.html#home" class="logo">
                 <img src="images/logo.svg" alt="Logo">
             </a>
 
+            <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                aria-expanded="false" aria-label="Toggle navigation">
+                data-bs-target="#navbarSupportedContent">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
+            <!-- Nav Links -->
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <ul class="navbar-nav me-auto">
 
                     <li class="nav-item">
-                        <a class="nav-link active" href="index.html#creation">Creation</a>
+                        <a class="nav-link active" href="#creation">Creation</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="about.html">About</a>
+                        <a class="nav-link" href="#about">About</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="testimonials.html">Testimonials</a>
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
                     </li>
 
                     <li class="nav-item">
@@ -58,77 +60,263 @@
                     </li>
 
                 </ul>
+
+                <!-- Nav Buttons -->
                 <div class="d-flex navbtn">
-                    <button type="button" class="btn btn-info navbtn1">Get started</button>
-                    <button  class="btn btn-outline-light navbtn2">Login</button>
+                    <button class="btn btn-primary navbtn1">Get started</button>
+                    <button class="btn btn-outline-light navbtn2">Login</button>
                 </div>
             </div>
+
         </div>
     </nav>
-    <!-- NAVBAR END -->
-         <main>
-            <!-- HOME START -->
-<section id="home">
-    
-    <center>
-        <button class="btn btn-outline-light homebtn1">🟢Book a live demo today</button>
-        <h1 class="homeh1">Let's build AI agents <br>together </h1>
-        <p class="homep">Our platform helps you build, test, and deliver faster — so you 
-            <br>can focus on what matters.</p>
-            <button class="btn btn-primary homebtn2"> Get started <i class="fa fa-arrow-right" style="font-size:16px"></i></button>
-            <button class="btn btn-outline-light homebtn3">Book a demo</button>
-            <img src="images/homepg.png" alt="" width="50%" class="homeimg">
+    <!-- ================= NAVBAR END ================= -->
+
+
+    <main>
+
+        <!-- ================= HOME SECTION START ================= -->
+        <section id="home">
+            <center>
+
+                <button class="btn btn-outline-light homebtn1">
+                    🟢 Book a live demo today
+                </button>
+
+                <h1 class="homeh1">
+                    Let's build AI agents <br> together
+                </h1>
+
+                <p class="homep">
+                    Our platform helps you build, test, and deliver faster —
+                    <br> can focus on what matters.
+                </p>
+
+                <button class="btn btn-primary homebtn2">
+                    Get started <i class="fa fa-arrow-right"></i>
+                </button>
+
+                <button class="btn btn-outline-light homebtn3">
+                    Book a demo
+                </button>
+
+                <!-- Home Image -->
+                <img src="images/homepg.png" alt="Home Image" width="50%" class="homeimg">
+
             </center>
-            </section>
-            <!-- HOME END -->
-             <!-- CREATION START -->
-           <section id="creation">
-  <center>
-    <div class="creat-main container">
+        </section>
+        <!-- ================= HOME SECTION END ================= -->
+
+
+        <!-- ================= CREATION SECTION START ================= -->
+        <section id="creation">
+            <div class="creat-main container">
+
+                <!-- Creation Header -->
+                <div class="creat-header text-center">
+                    <h1 class="creation-h1">Our latest creation</h1>
+                    <p class="creation-p">
+                        A visual collection of our most recent works —
+                        <br> intention, emotion, and style.
+                    </p>
+                </div>
+
+                <!-- Creation Cards -->
+                <div class="creation-main">
+
+                    <!-- Card 1 -->
+                    <div class="creat-1">
+                        <img src="images/creatimg1.jpg" class="creat-img" alt="">
+                        <div class="creat-content d-none">
+                            <h1 class="creat-h1">Prompt engineers</h1>
+                            <p class="creat-p">
+                                Bridging the gap between human intent and machine understanding.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="creat-2">
+                        <img src="images/creatimg2.jpg" class="creat-img" alt="">
+                        <div class="creat-content d-none">
+                            <h1 class="creat-h1">Data scientists</h1>
+                            <p class="creat-p">
+                                Turning data into actionable insights and growth.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="creat-3">
+                        <img src="images/creatimg3.jpg" class="creat-img" alt="">
+                        <div class="creat-content d-none">
+                            <h1 class="creat-h1">Software engineers</h1>
+                            <p class="creat-p">
+                                Building scalable systems that bring ideas to life.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- ================= CREATION SECTION END ================= -->
+
+
+        <!-- ================= ABOUT SECTION START ================= -->
+        <section id="about">
+            <div class="about-main">
+
+                <!-- About Header -->
+                <div class="about-header text-center">
+                    <h1 class="about-h3">About Our Apps</h1>
+                    <p class="about-p">
+                        A visual collection of our most recent works —
+                        <br> intention, emotion, and style.
+                    </p>
+                </div>
+
+                <!-- About Cards -->
+                <div class="about-cards d-flex justify-content-center align-items-center">
+
+                    <!-- About Card 1 -->
+                    <div class="about-card text-center">
+                        <img src="images/about-1.png" class="abt-img1" width="15%" alt="">
+                        <h3 class="abth3-1">Lightning-Fast Performance</h3>
+                        <p class="abtp-1">
+                            Built with speed — minimal load times and optimized.
+                        </p>
+                    </div>
+
+                    <div class="vertical-line"></div>
+
+                    <!-- About Card 2 -->
+                    <div class="about-card text-center">
+                        <img src="images/about-2.png" class="abt-img2" width="15%" alt="">
+                        <h3 class="abth3-2">
+                            Beautifully Designed <br> Components
+                        </h3>
+                        <p class="abtp-2">
+                            Modern, pixel-perfect UI components.
+                        </p>
+                    </div>
+
+                    <div class="vertical-line"></div>
+
+                    <!-- About Card 3 -->
+                    <div class="about-card text-center">
+                        <img src="images/about-3.png" class="abt-img3" width="15%" alt="">
+                        <h3 class="abth3-3">Plug-and-Play Integration</h3>
+                        <p class="abtp-3">
+                            Simple setup with React, Next.js and Tailwind.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- ================= ABOUT SECTION END ================= -->
+<!-- ================= TESTIMONIAL SECTION START ================= -->
+<section id="testimonials">
+    <div class="test-main container">
+
+        <!-- Testimonial Header -->
+        <div class="test-header text-center">
+            <h1 class="test-h1">Our testimonials</h1>
+            <p class="test-p">
+                A visual collection of our most recent works —
+                <br> intention, emotion, and style.
+            </p>
+        </div>
+
         <div class="row">
-      <h1 class="creation-h1">Our latest creation</h1>
-      <p class="creation-p">A visual collection of our most recent works - each piece crafted with <br> intention, emotion, and style.</p>
-      
-      <div class="creat-1 col-4">
-        <img src="images/creatimg1.jpg" alt="" width="100%" class="creat-img">
-        <h1 class="creat-h1">Prompt engineers</h1>
-        <p class="creat-p">Bridging the gap between human intent and machine understanding through expert<br> prompt design.</p>
-      </div>
-      <div class="creat-2 col-4">
-        <img src="images/creatimg2.jpg" alt="" width="100%" class="creat-img">
-        <h1 class="creat-h1">Data scientists</h1>
-        <p class="creat-p">Turning data into actionable insights that drive intelligent innovation and growth.</p>
-      </div>
-      <div class="creat-3 col-4">
-        <img src="images/creatimg3.jpg" alt="" width="100%" class="creat-img">
-        <h1 class="creat-h1">Software engineers</h1>
-        <p class="creat-p">Building scalable and efficient systems that bring ideas to life through code.</p>
-      </div>
-</div>
+
+            <!-- Card 1 -->
+            <div class="test-card1 col-lg-4 col-md-6">
+                <h5 class="testh5-1">
+                    Super clean and easy to use. These components saved me hours of dev time!
+                </h5>
+                <div class="test-content d-flex">
+                    <img src="images/test-card1.jpg" class="test-img" alt="">
+                    <p class="tc-p1">Richard Nelson</p>
+                    <p class="tc-p2">AI Content Marketer</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="test-card2 col-lg-4 col-md-6">
+                <h5 class="testh5-1">
+                    The design quality is top-notch. Highly recommended!
+                </h5>
+                <div class="test-content d-flex">
+                    <img src="images/test-card2.jpg" class="test-img" alt="">
+                    <p class="tc-p1">Sophia Martinez</p>
+                    <p class="tc-p2">UI/UX Designer</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="test-card3 col-lg-4 col-md-6">
+                <h5 class="testh5-1">
+                    Absolutely love the reusability of these components.
+                </h5>
+                <div class="test-content d-flex">
+                    <img src="images/test-card3.jpg" class="test-img" alt="">
+                    <p class="tc-p1">Ethan Roberts</p>
+                    <p class="tc-p2">Frontend Developer</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="test-card4 col-lg-4 col-md-6">
+                <h5 class="testh5-1">
+                    Clean, elegant, and efficient. A dream for developers.
+                </h5>
+                <div class="test-content d-flex">
+                    <img src="images/test-card4.jpg" class="test-img" alt="">
+                    <p class="tc-p1">Isabella Kim</p>
+                    <p class="tc-p4">Product Designer</p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="test-card5 col-lg-4 col-md-6">
+                <h5 class="testh5-1">
+                    Everything works seamlessly. One of the best UI kits I've used.
+                </h5>
+                <div class="test-content d-flex">
+                    <img src="images/test-card5.jpg" class="test-img" alt="">
+                    <p class="tc-p1">Liam Johnson</p>
+                    <p class="tc-p2">Software Engineer</p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="test-card6 col-lg-4 col-md-6">
+                <h5 class="testh5-1">
+                    Brilliantly structured components with modern styling.
+                </h5>
+                <div class="test-content d-flex">
+                    <img src="images/test-card6.jpg" class="test-img" alt="">
+                    <p class="tc-p1">Ava Patel</p>
+                    <p class="tc-p6">Full Stack Developer</p>
+                </div>
+            </div>
+
+        </div>
     </div>
-  </center>
 </section>
-<!-- CREATION END -->
- <!-- ABOUT START -->
-<section id="about">
-    <center>
-<h1>About our apps</h1>
-<p>A visual collection of our most recent works - each piece crafted with<br> intention, emotion, and style.</p>
-<div class="about-1"></div>
-    </center>
+<!-- ================= TESTIMONIAL SECTION END ================= -->
+
+
+        
+        <!-- ================= TESTIMONIAL SECTION END ================= -->
 
     </main>
-    <footer>
-        <!-- place footer here -->
-    </footer>
-    <!-- Bootstrap JavaScript Libraries -->
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-        crossorigin="anonymous"></script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
-        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
-        crossorigin="anonymous"></script>
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 </html>
